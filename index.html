@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website khám phá Phố cổ Hoa Lư – không gian văn hóa tái hiện kiến trúc Đại Việt thế kỷ X bên hồ Kỳ Lân, Ninh Bình.">
+<meta name="theme-color" content="#17130f">
+<title>PHỐ CỔ HOA LƯ | Dấu ấn Đại Việt – Tổ 4, 12A6</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--night:#17130f;--night2:#241b15;--red:#7d2e24;--red2:#a74431;--gold:#d8ad62;--gold2:#f1d69b;--cream:#f8f1e5;--paper:#fffaf1;--ink:#2b241d;--muted:#74685b;--line:#e7dac5;--shadow:0 18px 50px #26170f18}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Be Vietnam Pro',Arial,sans-serif;line-height:1.75}
+a{color:inherit}img{max-width:100%;display:block}button{font:inherit}
+.topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),#f4e2b9,var(--red))}
+.navbar{position:sticky;top:0;z-index:50;background:#17130ff2;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff20}
+.nav-inner{max-width:1240px;margin:auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-width:220px}
+.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:23px}
+.brand b{display:block;font:700 15px 'Playfair Display',serif;letter-spacing:1.3px}.brand small{display:block;color:#c9bba5;font-size:10px;letter-spacing:2px}
+.navlinks{display:flex;align-items:center;gap:4px}.navlinks a{color:#f7eddd;text-decoration:none;font-size:12px;font-weight:600;padding:10px 11px;border-radius:30px;transition:.25s}.navlinks a:hover,.navlinks a.active{color:var(--gold2);background:#ffffff12}
+.menu-btn{display:none;border:1px solid #ffffff55;background:transparent;color:white;border-radius:10px;padding:8px 12px}
+.hero{position:relative;min-height:690px;display:flex;align-items:center;overflow:hidden;background:var(--night);color:white}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,#100d0bea 0%,#17110bc7 43%,#17110b38 100%),linear-gradient(0deg,#17130f 0%,transparent 35%),url('https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/1/19/2376150ad41d40878ea27077900dce7f') center 48%/cover;transform:scale(1.02)}
+.hero:after{content:"";position:absolute;inset:22px;border:1px solid #e6c98766;pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:1240px;width:100%;margin:auto;padding:100px 50px 130px}
+.eyebrow{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:4px;text-transform:uppercase}
+.hero h1{font:800 clamp(48px,8vw,100px)/1.04 'Playfair Display',Georgia,serif;letter-spacing:1px;margin:24px 0 20px;max-width:850px;text-shadow:0 8px 35px #000}
+.hero h1 span{display:block;color:var(--gold2);font-size:.52em;letter-spacing:5px;margin-top:15px}
+.hero p{max-width:620px;color:#f3e9d8;font-size:17px;line-height:1.9}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 23px;border-radius:3px;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.3px;transition:.25s}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#25170e;box-shadow:0 9px 24px #0004}.btn-gold:hover{transform:translateY(-3px);filter:brightness(1.06)}
+.btn-outline{border:1px solid #e9d6ae;color:#fff}.btn-outline:hover{background:#ffffff18}
+.hero-caption{position:absolute;right:7%;bottom:52px;color:#e8d4ad;font-size:11px;letter-spacing:2px;writing-mode:vertical-rl}
+main{overflow:hidden}.wrap{max-width:1160px;margin:auto;padding:0 24px}
+.intro-strip{background:var(--night2);color:#f7eddd;border-bottom:1px solid #c99e5366}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);max-width:1160px;margin:auto;padding:28px 24px}
+.strip-item{padding:5px 28px;border-right:1px solid #ffffff25}.strip-item:first-child{padding-left:0}.strip-item:last-child{border:0}
+.strip-item b{display:block;color:var(--gold2);font:700 25px 'Playfair Display',serif}.strip-item span{font-size:12px;color:#d6c9b6}
+section{padding:94px 0;scroll-margin-top:72px}
+.section-head{max-width:760px;margin-bottom:38px}.kicker{color:var(--red2);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h2{font:700 clamp(32px,5vw,52px)/1.2 'Playfair Display',Georgia,serif;color:#49251c;margin:10px 0 16px}
+.section-head p,.body-copy{color:var(--muted);font-size:15px;line-height:1.9}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.intro-photo{position:relative;padding:0 0 22px 22px}.intro-photo:before{content:"";position:absolute;left:0;bottom:0;width:72%;height:75%;border:1px solid var(--gold);z-index:0}
+.intro-photo img{position:relative;z-index:1;width:100%;height:430px;object-fit:cover;box-shadow:var(--shadow)}
+.photo-note{position:absolute;z-index:2;right:-18px;bottom:42px;background:var(--night);color:#f8e7c6;padding:15px 20px;max-width:210px;font:600 13px/1.6 'Playfair Display',serif}
+.fact-note{padding:19px 22px;background:#efe3cd;border-left:4px solid var(--gold);font-size:13px;color:#5c4b38;margin-top:26px}
+.feature-section{background:#f0e6d6}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature-card{background:var(--paper);box-shadow:var(--shadow);transition:.3s;overflow:hidden}
+.feature-card:hover{transform:translateY(-7px)}
+.feature-card img{width:100%;height:230px;object-fit:cover;transition:.6s}.feature-card:hover img{transform:scale(1.04)}
+.feature-body{padding:24px}.feature-number{font:700 12px 'Playfair Display',serif;color:var(--red2);letter-spacing:2px}.feature-body h3{font:700 22px 'Playfair Display',serif;color:#49251c;margin:7px 0 9px}.feature-body p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px}
+.timeline:before{content:"";position:absolute;top:13px;left:10%;right:10%;height:1px;background:var(--gold)}
+.time-card{position:relative;padding-top:40px}.time-card:before{content:"";position:absolute;top:6px;left:0;width:15px;height:15px;background:var(--red);border:4px solid var(--cream);outline:1px solid var(--gold);border-radius:50%}
+.time-card b{font:700 18px 'Playfair Display',serif;color:var(--red)}.time-card p{font-size:13px;color:var(--muted)}
+.gallery-section{background:var(--night);color:white}
+.gallery-section h2{color:#f7e8cb}.gallery-section .section-head p{color:#c8bba9}
+.gallery{display:grid;grid-template-columns:1.25fr .85fr .85fr;grid-template-rows:220px 220px;gap:14px}
+.gallery figure{margin:0;position:relative;overflow:hidden;cursor:pointer;background:#30231a}
+.gallery figure:first-child{grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:.6s;opacity:.88}.gallery figure:hover img{transform:scale(1.07);opacity:1}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 16px;background:linear-gradient(transparent,#100b08d9);font:600 16px 'Playfair Display',serif;color:#fff}
+.gallery-hint{color:#b9aa95;font-size:11px;margin-top:13px}
+.experience-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.experience{display:flex;gap:18px;padding:23px;background:#fffaf1;border:1px solid var(--line)}
+.exp-icon{flex:0 0 48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#efe0c3;color:var(--red);font-size:22px}
+.experience h3{font:700 18px 'Playfair Display',serif;margin:0 0 5px;color:#49251c}.experience p{font-size:13px;color:var(--muted);margin:0}
+.video-panel{background:linear-gradient(120deg,#21150f,#58251d);color:#fff;padding:52px;border:1px solid #b88b4e;position:relative;overflow:hidden}
+.video-panel:after{content:"HOA LƯ";position:absolute;right:-20px;bottom:-65px;font:800 130px 'Playfair Display',serif;color:#ffffff0b}
+.video-panel h2{color:#f8e7c6}.video-panel p{max-width:650px;color:#dfd1bf}.video-panel .btn{position:relative;z-index:1}
+.location-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:stretch}
+.location-info{background:#fffaf1;padding:30px;border:1px solid var(--line)}
+.location-info h3{font:700 23px 'Playfair Display',serif;color:#49251c;margin-top:0}
+.location-info p{font-size:13px;color:var(--muted)}
+.map-frame{width:100%;min-height:360px;border:0;filter:saturate(.8)}
+.team-section{background:#f0e6d6}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.person{background:#fffaf1;padding:20px;border:1px solid #e7d7bd;position:relative}
+.person .initial{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:var(--gold2);font:700 18px 'Playfair Display',serif;margin-bottom:12px}
+.person b{display:block;color:#49251c;font-size:15px}.person small{color:var(--muted);font-size:12px}
+.bar{height:5px;background:#e8dece;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold))}
+.person strong{font-size:12px;color:var(--red)}
+.team-footnote{font-size:11px;color:#766858;margin-top:18px}
+.sources{background:#e9decc;padding:28px 0}.sources h3{font:700 17px 'Playfair Display',serif;color:#49251c}.source-links{display:flex;flex-wrap:wrap;gap:12px}.source-links a{font-size:12px;color:#743528;text-decoration-thickness:1px;text-underline-offset:3px}
+.code-section{background:#191511;color:#f7eddd}.code-section h2{color:#f4dfb8}.code-section .section-head p{color:#c8bba9}
+.code-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.code-card{background:#241e18;border:1px solid #79604466;padding:22px;min-width:0}
+.code-card h3{font:700 18px 'Playfair Display',serif;color:var(--gold2);margin:0 0 12px}
+.code-card pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#100e0c;color:#e9d8b9;padding:16px;font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;overflow:auto}
+.code-card p{color:#cbbda9;font-size:12px;margin:12px 0 0}.code-card p b{color:#f1d69b}
+.faq-list{max-width:850px}.faq{border-bottom:1px solid var(--line)}.faq button{width:100%;padding:19px 0;border:0;background:none;text-align:left;font-weight:700;color:#49251c;display:flex;justify-content:space-between;cursor:pointer}.faq .answer{display:none;padding:0 0 18px;color:var(--muted);font-size:13px}.faq.open .answer{display:block}.faq button span{color:var(--red2);font-size:20px}
+footer{background:#100d0a;color:#e8dbc5;padding:55px 24px 28px}
+.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:30px;align-items:flex-start}
+footer h2{color:var(--gold2);font-size:28px;margin:0 0 8px}footer p{font-size:12px;color:#b8aa96;margin:5px 0}
+.footer-bottom{max-width:1160px;margin:30px auto 0;padding-top:18px;border-top:1px solid #ffffff24;display:flex;justify-content:space-between;gap:15px;color:#958875;font-size:11px}
+.to-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:1px solid var(--gold);background:#201710;color:var(--gold2);border-radius:50%;font-size:20px;cursor:pointer;z-index:20;opacity:0;pointer-events:none;transition:.25s}.to-top.show{opacity:1;pointer-events:auto}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:920px){.navlinks{gap:0}.navlinks a{font-size:10px;padding:9px 7px}.brand{min-width:175px}.intro-grid{gap:32px}.gallery{grid-template-rows:180px 180px}.team-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.nav-inner{min-height:64px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#17130f;flex-direction:column;align-items:stretch;padding:12px 22px 20px;border-top:1px solid #ffffff20}.navlinks.open{display:flex}.navlinks a{font-size:13px;padding:11px 14px}.hero{min-height:620px}.hero-content{padding:80px 28px 110px}.hero:after{inset:10px}.hero-caption{display:none}.strip-grid{grid-template-columns:1fr;gap:18px}.strip-item{padding:0;border:0;border-bottom:1px solid #ffffff22;padding-bottom:14px}.strip-item:last-child{border:0;padding-bottom:0}section{padding:68px 0}.intro-grid,.location-grid{grid-template-columns:1fr}.intro-photo img{height:310px}.photo-note{right:0;bottom:32px}.feature-grid{grid-template-columns:1fr}.feature-card img{height:220px}.timeline{grid-template-columns:1fr;gap:8px}.timeline:before{top:10px;bottom:10px;left:7px;right:auto;width:1px;height:auto}.time-card{padding:0 0 12px 35px}.time-card:before{top:5px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:230px 150px 150px}.gallery figure:first-child{grid-column:span 2;grid-row:auto}.experience-grid,.code-grid{grid-template-columns:1fr}.video-panel{padding:30px 24px}.team-grid{grid-template-columns:1fr 1fr}.footer-inner,.footer-bottom{flex-direction:column}.map-frame{min-height:300px}}
+@media(max-width:430px){.team-grid{grid-template-columns:1fr}.hero h1{font-size:48px}.hero p{font-size:14px}.brand{min-width:0}.brand b{font-size:12px}.brand small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="#trang-chu"><span class="brand-mark">華</span><span><b>HOA LƯ ANCIENT TOWN</b><small>NINH BÌNH · VIỆT NAM</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰ Menu</button>
+    <div class="navlinks" id="navLinks">
+      <a href="#trang-chu">Trang chủ</a><a href="#gioi-thieu">Giới thiệu</a><a href="#diem-nhan">Điểm nhấn</a><a href="#trai-nghiem">Trải nghiệm</a><a href="#hinh-anh">Thư viện ảnh</a><a href="#ban-do">Bản đồ</a><a href="#thanh-vien">Tổ 4</a><a href="#ma-nguon">Mã nguồn</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="trang-chu">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="eyebrow">Ninh Bình · Miền di sản</div>
+    <h1>PHỐ CỔ<span>HOA LƯ</span></h1>
+    <p>Chạm vào dấu xưa Đại Việt giữa lòng Ninh Bình — nơi mái ngói, đèn lồng và mặt hồ Kỳ Lân cùng kể câu chuyện văn hóa nghìn năm.</p>
+    <div class="hero-actions"><a class="btn btn-gold" href="#gioi-thieu">KHÁM PHÁ KHÔNG GIAN <span>↗</span></a><a class="btn btn-outline" href="#hinh-anh">CHIÊM NGƯỠNG HÌNH ẢNH</a></div>
+  </div>
+  <div class="hero-caption">A JOURNEY THROUGH VIETNAMESE HERITAGE</div>
+</header>
+
+<div class="intro-strip">
+  <div class="strip-grid">
+    <div class="strip-item"><b>Thế kỷ X</b><span>Cảm hứng văn hóa Đại Việt thời Đinh – Tiền Lê</span></div>
+    <div class="strip-item"><b>Hồ Kỳ Lân</b><span>Không gian cảnh quan nổi bật giữa lòng Ninh Bình</span></div>
+    <div class="strip-item"><b>Văn hóa & làng nghề</b><span>Nơi hội tụ trải nghiệm, sản phẩm thủ công và ẩm thực</span></div>
+  </div>
+</div>
+
+<main>
+<section id="gioi-thieu">
+  <div class="wrap">
+    <div class="intro-grid">
+      <div class="reveal">
+        <div class="kicker">01 · Câu chuyện điểm đến</div>
+        <h2>Một góc Đại Việt xưa giữa nhịp sống hôm nay</h2>
+        <p class="body-copy">Phố cổ Hoa Lư là không gian văn hóa – du lịch được xây dựng bên hồ Kỳ Lân, lấy cảm hứng từ kiến trúc và đời sống Đại Việt thế kỷ X. Những dãy nhà mái ngói, đèn lồng, gian hàng thủ công và không gian ven hồ gợi mở hình ảnh phố phường truyền thống.</p>
+        <p class="body-copy">Công trình được khánh thành giai đoạn đầu vào tháng 1 năm 2022, hướng đến giới thiệu nét đẹp văn hóa xưa và góp phần làm phong phú trải nghiệm du lịch tại Ninh Bình.</p>
+        <div class="fact-note"><b>Thông tin cần phân biệt:</b> Phố cổ Hoa Lư hiện nay là công trình tái hiện không gian văn hóa truyền thống, không phải toàn bộ một khu phố nguyên gốc còn tồn tại từ thế kỷ X. Cố đô Hoa Lư lịch sử là quần thể di tích riêng gắn với kinh đô Đại Cồ Việt.</div>
+      </div>
+      <div class="intro-photo reveal">
+        <img src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/1/19/2376150ad41d40878ea27077900dce7f" alt="Không gian Phố cổ Hoa Lư bên hồ Kỳ Lân" loading="lazy">
+        <div class="photo-note">Nét xưa được gợi lại qua kiến trúc và cảnh quan.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature-section" id="diem-nhan">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">02 · Bản sắc riêng</div><h2>Ba nét chấm phá làm nên Hoa Lư</h2><p>Không chỉ là một điểm dạo chơi, nơi đây còn giới thiệu những lát cắt văn hóa truyền thống qua kiến trúc, nghề thủ công và đời sống ẩm thực.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card reveal"><img src="https://kenh14cdn.com/203336854389633024/2025/1/9/tp-pho-co-hoa-lu-ninh-binh-12-2896-9748-1736389926067-17363899274321919254469.png" alt="Dãy nhà và không gian kiến trúc phố cổ" loading="lazy"><div class="feature-body"><span class="feature-number">01 / KIẾN TRÚC</span><h3>Dáng xưa trong từng nếp nhà</h3><p>Mái ngói, nhà gỗ, lối đi và đèn lồng tạo nên không gian gợi nhớ kiến trúc truyền thống Việt Nam.</p></div></article>
+      <article class="feature-card reveal"><img src="https://danviet.ex-cdn.com/files/f1/296231569849192448/2023/3/12/334766366418840352471912347439-1678538502-774-width1536height2048-1678600840484-1678600840645626840614.jpg" alt="Cổng và không gian phố cổ Hoa Lư" loading="lazy"><div class="feature-body"><span class="feature-number">02 / LÀNG NGHỀ</span><h3>Tinh hoa bàn tay Việt</h3><p>Các gian trưng bày giới thiệu sản phẩm thủ công truyền thống như gốm Bồ Bát, đá mỹ nghệ Ninh Vân và thêu ren Văn Lâm.</p></div></article>
+      <article class="feature-card reveal"><img src="https://alohavietnam.net/media/data/tin-tuc/%E1%BA%A2nh/Hoa_Lu_Ancient_Town/Hoa_Lu_Ancient_Town_Ninh_Binh_5.jpg" alt="Không gian trải nghiệm và tham quan phố cổ" loading="lazy"><div class="feature-body"><span class="feature-number">03 / ẨM THỰC</span><h3>Hương vị của miền di sản</h3><p>Không gian ẩm thực góp phần giới thiệu món ăn, đặc sản và nét sinh hoạt gần gũi của nhiều vùng miền.</p></div></article>
+    </div>
+    <div class="timeline reveal">
+      <div class="time-card"><b>Ý tưởng văn hóa</b><p>Lấy cảm hứng từ kiến trúc và đời sống Đại Việt thế kỷ X.</p></div>
+      <div class="time-card"><b>Tháng 01 · 2022</b><p>Phố cổ Hoa Lư giai đoạn đầu được khánh thành và đưa vào khai thác.</p></div>
+      <div class="time-card"><b>Ngày nay</b><p>Trở thành điểm nhấn trải nghiệm văn hóa và du lịch về đêm tại Ninh Bình.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="trai-nghiem">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">03 · Trải nghiệm đáng nhớ</div><h2>Đến đây, bạn có thể làm gì?</h2><p>Một hành trình thong thả để cảm nhận vẻ đẹp không gian, tìm hiểu văn hóa và lưu giữ những khoảnh khắc đáng nhớ.</p></div>
+    <div class="experience-grid">
+      <article class="experience reveal"><div class="exp-icon">✦</div><div><h3>Dạo bước ngắm phố lên đèn</h3><p>Ngắm những dãy nhà truyền thống và ánh đèn lồng tạo nên không khí ấm áp khi đêm xuống.</p></div></article>
+      <article class="experience reveal"><div class="exp-icon">⌂</div><div><h3>Tìm hiểu sản phẩm làng nghề</h3><p>Khám phá các sản phẩm thủ công và câu chuyện phía sau nghề truyền thống.</p></div></article>
+      <article class="experience reveal"><div class="exp-icon">❖</div><div><h3>Thưởng thức ẩm thực</h3><p>Tham quan các gian hàng và tìm hiểu hương vị đặc sản địa phương, vùng miền.</p></div></article>
+      <article class="experience reveal"><div class="exp-icon">◉</div><div><h3>Lưu giữ khoảnh khắc</h3><p>Chụp ảnh bên hồ, dưới ánh đèn lồng và giữa những góc kiến trúc mang phong vị xưa.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="hinh-anh">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">04 · Bộ sưu tập hình ảnh</div><h2>Hoa Lư qua những khung hình</h2><p>Một vài góc nhìn về không gian kiến trúc và cảnh quan đặc trưng của Phố cổ Hoa Lư.</p></div>
+    <div class="gallery reveal">
+      <figure><img src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/1/19/2376150ad41d40878ea27077900dce7f" alt="Toàn cảnh phố cổ bên hồ" loading="lazy"><figcaption>Không gian bên hồ Kỳ Lân</figcaption></figure>
+      <figure><img src="https://bizweb.dktcdn.net/100/514/026/files/pho-co-hoa-lu-ninh-binh-5.jpg?v=1765479847261" alt="Cầu và đèn lồng tại phố cổ" loading="lazy"><figcaption>Ánh đèn và sắc màu</figcaption></figure>
+      <figure><img src="https://danviet.ex-cdn.com/files/f1/296231569849192448/2023/3/12/334766366418840352471912347439-1678538502-774-width1536height2048-1678600840484-1678600840645626840614.jpg" alt="Cổng kiến trúc truyền thống" loading="lazy"><figcaption>Dấu ấn kiến trúc</figcaption></figure>
+      <figure><img src="https://alohavietnam.net/media/data/tin-tuc/%E1%BA%A2nh/Hoa_Lu_Ancient_Town/Hoa_Lu_Ancient_Town_Ninh_Binh_5.jpg" alt="Góc phố cổ Hoa Lư" loading="lazy"><figcaption>Góc phố bình yên</figcaption></figure>
+      <figure><img src="https://kenh14cdn.com/203336854389633024/2025/1/9/tp-pho-co-hoa-lu-ninh-binh-12-2896-9748-1736389926067-17363899274321919254469.png" alt="Dãy nhà trong phố cổ" loading="lazy"><figcaption>Nếp nhà xưa</figcaption></figure>
+    </div>
+    <p class="gallery-hint">Ảnh minh họa được dẫn từ các trang báo chí và giới thiệu du lịch; cần kết nối Internet để tải ảnh.</p>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="video-panel reveal">
+      <div class="kicker">05 · Thước phim khám phá</div>
+      <h2>Mời bạn ghé thăm Hoa Lư</h2>
+      <p>Khám phá thêm hình ảnh, hoạt động và không khí tại Phố cổ Hoa Lư qua các video giới thiệu về điểm đến.</p>
+      <a class="btn btn-gold" href="https://www.youtube.com/results?search_query=Ph%E1%BB%91+c%E1%BB%95+Hoa+L%C6%B0+Ninh+B%C3%ACnh" target="_blank" rel="noopener">▶ XEM VIDEO VỀ PHỐ CỔ HOA LƯ</a>
+    </div>
+  </div>
+</section>
+
+<section id="ban-do">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">06 · Tìm đường đến đây</div><h2>Hẹn gặp ở Ninh Bình</h2><p>Phố cổ Hoa Lư nằm trong khu vực hồ Kỳ Lân, thuộc phường Hoa Lư, tỉnh Ninh Bình.</p></div>
+    <div class="location-grid reveal">
+      <div class="location-info"><h3>Thông tin điểm đến</h3><p><b>Địa điểm:</b> Khu vực hồ Kỳ Lân, phường Hoa Lư, tỉnh Ninh Bình, Việt Nam.</p><p><b>Không gian nổi bật:</b> Phố kiến trúc truyền thống, khu giới thiệu làng nghề, khu ẩm thực và cảnh quan hồ.</p><p><b>Gợi ý:</b> Tìm hiểu thông tin hoạt động và dịch vụ tại điểm đến trước chuyến tham quan.</p><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%91+c%E1%BB%95+Hoa+L%C6%B0+Ninh+B%C3%ACnh" target="_blank" rel="noopener">MỞ BẢN ĐỒ ↗</a></div>
+      <iframe class="map-frame" title="Bản đồ Phố cổ Hoa Lư" loading="lazy" src="https://www.google.com/maps?q=Ph%E1%BB%91%20c%E1%BB%95%20Hoa%20L%C6%B0%2C%20Ninh%20B%C3%ACnh&output=embed" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="team-section" id="thanh-vien">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">07 · Dấu ấn tập thể</div><h2>Đội ngũ thực hiện – Tổ 4</h2><p>Mỗi thành viên đảm nhận một phần công việc, cùng phối hợp để hoàn thiện sản phẩm website.</p></div>
+    <div class="team-grid">
+      <article class="person reveal"><div class="initial">D</div><b>Dư</b><small>Thiết kế, lập trình và hoàn thiện website</small><div class="bar"><i style="width:35%"></i></div><strong>35% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">B</div><b>Băng</b><small>Tìm kiếm hình ảnh</small><div class="bar"><i style="width:10%"></i></div><strong>10% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">M</div><b>Mai</b><small>Tìm kiếm nội dung</small><div class="bar"><i style="width:10%"></i></div><strong>10% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">H</div><b>Hải</b><small>Tìm kiếm video</small><div class="bar"><i style="width:8%"></i></div><strong>8% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">M</div><b>Mây</b><small>Tìm kiếm nội dung</small><div class="bar"><i style="width:10%"></i></div><strong>10% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">M</div><b>Mít</b><small>Tìm kiếm thông tin</small><div class="bar"><i style="width:7%"></i></div><strong>7% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">D</div><b>Duyên</b><small>Tìm kiếm thông tin</small><div class="bar"><i style="width:7%"></i></div><strong>7% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">T</div><b>Thuỳ</b><small>Tìm kiếm nội dung</small><div class="bar"><i style="width:8%"></i></div><strong>8% đóng góp</strong></article>
+      <article class="person reveal"><div class="initial">Đ</div><b>Định</b><small>Tìm kiếm thông tin</small><div class="bar"><i style="width:5%"></i></div><strong>5% đóng góp</strong></article>
+    </div>
+    <p class="team-footnote">Tỷ lệ phần trăm là mức phân chia ước tính để trình bày đóng góp của nhóm; tổng cộng 100%.</p>
+  </div>
+</section>
+
+<section id="ma-nguon" class="code-section">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">08 · Góc công nghệ</div><h2>Giải mã website</h2><p>Các đoạn mã tiêu biểu và tác dụng của chúng. Phần này được thiết kế để nhóm có thể giới thiệu khi giáo viên hỏi về cách xây dựng website.</p></div>
+    <div class="code-grid">
+      <article class="code-card reveal"><h3>01. Khung HTML</h3><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Phố cổ Hoa Lư&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  Nội dung trang web
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p><b>Tác dụng:</b> Khai báo tài liệu HTML, xác định ngôn ngữ, thông tin trang và vùng nội dung hiển thị.</p></article>
+      <article class="code-card reveal"><h3>02. Thanh điều hướng</h3><pre><code>&lt;nav&gt;
+  &lt;a href="#gioi-thieu"&gt;Giới thiệu&lt;/a&gt;
+  &lt;a href="#hinh-anh"&gt;Hình ảnh&lt;/a&gt;
+  &lt;a href="#ban-do"&gt;Bản đồ&lt;/a&gt;
+&lt;/nav&gt;</code></pre><p><b>Tác dụng:</b> Tạo menu. Thẻ <code>a</code> là liên kết; <code>href</code> trỏ đến phần tử có ID tương ứng.</p></article>
+      <article class="code-card reveal"><h3>03. Chèn hình ảnh</h3><pre><code>&lt;img src="duong-dan-anh.jpg"
+     alt="Phố cổ Hoa Lư"&gt;</code></pre><p><b>Tác dụng:</b> Hiển thị hình ảnh. <code>src</code> là đường dẫn ảnh, <code>alt</code> mô tả nội dung ảnh.</p></article>
+      <article class="code-card reveal"><h3>04. Tạo khu vực nội dung</h3><pre><code>&lt;section id="gioi-thieu"&gt;
+  &lt;h2&gt;Giới thiệu&lt;/h2&gt;
+  &lt;p&gt;Nội dung giới thiệu...&lt;/p&gt;
+&lt;/section&gt;</code></pre><p><b>Tác dụng:</b> Chia trang thành từng phần độc lập; ID giúp menu liên kết đến đúng vị trí.</p></article>
+      <article class="code-card reveal"><h3>05. CSS định dạng giao diện</h3><pre><code>body {
+  font-family: Arial, sans-serif;
+  background: #f8f1e5;
+  color: #2b241d;
+}</code></pre><p><b>Tác dụng:</b> Chọn phông chữ, màu nền và màu chữ cho toàn trang.</p></article>
+      <article class="code-card reveal"><h3>06. Bố cục dạng lưới</h3><pre><code>.feature-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+  gap: 20px;
+}</code></pre><p><b>Tác dụng:</b> Sắp xếp các thẻ nội dung thành ba cột có khoảng cách đều nhau.</p></article>
+      <article class="code-card reveal"><h3>07. Hiển thị trên điện thoại</h3><pre><code>@media (max-width: 720px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}</code></pre><p><b>Tác dụng:</b> Khi màn hình nhỏ, các cột chuyển thành một cột để dễ đọc.</p></article>
+      <article class="code-card reveal"><h3>08. JavaScript mở menu</h3><pre><code>menuBtn.addEventListener(
+  'click', () =&gt; {
+    navLinks.classList.toggle('open');
+  }
+);</code></pre><p><b>Tác dụng:</b> Bắt sự kiện nhấn nút và bật/tắt menu trên màn hình điện thoại.</p></article>
+      <article class="code-card reveal"><h3>09. Hiệu ứng xuất hiện</h3><pre><code>const observer =
+  new IntersectionObserver(entries =&gt; {
+    entries.forEach(entry =&gt; {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  });</code></pre><p><b>Tác dụng:</b> Phát hiện phần tử đi vào vùng nhìn thấy để thêm lớp CSS tạo hiệu ứng xuất hiện.</p></article>
+      <article class="code-card reveal"><h3>10. Nút trở về đầu trang</h3><pre><code>toTop.addEventListener('click', () =&gt; {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+});</code></pre><p><b>Tác dụng:</b> Khi nhấn nút, trình duyệt cuộn mượt về đầu trang.</p></article>
+    </div>
+    <div class="fact-note" style="background:#2b241d;color:#eadcc5;border-color:#d8ad62"><b style="color:#f1d69b">Ghi nhớ:</b> HTML xây dựng cấu trúc và nội dung; CSS tạo giao diện và bố cục; JavaScript xử lý tương tác như mở menu, hiệu ứng và nút cuộn trang.</div>
+  </div>
+</section>
+
+<section id="hoi-dap">
+  <div class="wrap">
+    <div class="section-head reveal"><div class="kicker">09 · Hỏi nhanh – đáp gọn</div><h2>Điều bạn có thể muốn biết</h2></div>
+    <div class="faq-list reveal">
+      <div class="faq"><button type="button">Phố cổ Hoa Lư có phải phố cổ nguyên gốc từ thế kỷ X? <span>+</span></button><div class="answer">Không. Đây là không gian văn hóa được xây dựng mới, lấy cảm hứng từ kiến trúc và đời sống Đại Việt thế kỷ X.</div></div>
+      <div class="faq"><button type="button">Phố cổ Hoa Lư nằm ở đâu? <span>+</span></button><div class="answer">Phố cổ nằm trong khu vực hồ Kỳ Lân, thuộc phường Hoa Lư, tỉnh Ninh Bình.</div></div>
+      <div class="faq"><button type="button">Đến đây có thể tìm hiểu những gì? <span>+</span></button><div class="answer">Du khách có thể tìm hiểu kiến trúc truyền thống, sản phẩm làng nghề, ẩm thực và các hoạt động văn hóa – du lịch.</div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="sources">
+  <div class="wrap">
+    <h3>Nguồn tham khảo nội dung</h3>
+    <div class="source-links">
+      <a href="https://sodulich.ninhbinh.gov.vn/vi/tin-tuc-su-kien/pho-co-hoa-lu-1436.html" target="_blank" rel="noopener">Sở Du lịch Ninh Bình – Phố cổ Hoa Lư</a>
+      <a href="https://sodulich.ninhbinh.gov.vn/vi/tin-tuc-su-kien/phat-trien-du-lich-dem-tai-pho-co-hoa-lu-2640.html" target="_blank" rel="noopener">Sở Du lịch Ninh Bình – Du lịch đêm</a>
+      <a href="https://vietnamtourism.gov.vn/post/68732" target="_blank" rel="noopener">Cục Du lịch Quốc gia Việt Nam</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div><h2>PHỐ CỔ HOA LƯ</h2><p>Dấu ấn văn hóa Đại Việt · Ninh Bình · Việt Nam</p></div>
+    <div><p><b>SẢN PHẨM HỌC TẬP</b></p><p>Tổ 4 · Lớp 12A6</p><p>Thiết kế website giới thiệu điểm đến văn hóa – du lịch</p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 · WEBSITE GIỚI THIỆU PHỐ CỔ HOA LƯ</span><span>Gìn giữ nét đẹp văn hóa – Lan tỏa giá trị Việt Nam</span></div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Trở về đầu trang">↑</button>
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  toTop.classList.toggle('show', window.scrollY > 500);
+});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+document.querySelectorAll('.faq button').forEach(button => {
+  button.addEventListener('click', () => {
+    const item = button.parentElement;
+    item.classList.toggle('open');
+    button.querySelector('span').textContent = item.classList.contains('open') ? '−' : '+';
+  });
+});
+</script>
+</body>
+</html>
